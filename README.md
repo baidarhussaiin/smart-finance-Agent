@@ -1,6 +1,7 @@
 # FinAgent AI — Autonomous Smart Finance Agent
 
-![Status](https://img.shields.io/badge/Status-Live%20%26%20Functional-10B981?style=for-the-badge)
+!<img width="1915" height="1081" alt="d95efc7b-6607-4f80-8aa4-5bb1da5fbe31" src="https://github.com/user-attachments/assets/1b0a3656-dbd4-4e58-a4f8-22f93851cfbb" />
+
 ![Backend](https://img.shields.io/badge/Backend-FastAPI%20%7C%20LangGraph-6366F1?style=for-the-badge)
 ![Frontend](https://img.shields.io/badge/Frontend-React%20%7C%20TypeScript%20%7C%20Vite-38BDF8?style=for-the-badge)
 ![LLM](https://img.shields.io/badge/LLM-Groq%20Llama%203.3%2070B-F59E0B?style=for-the-badge)
