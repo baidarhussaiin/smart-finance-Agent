@@ -1,0 +1,24 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables (API Keys protection)
+.env
+.env.local
+.env.*.local
+
+# Node / React / Vite
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+.vite/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
