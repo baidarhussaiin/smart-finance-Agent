@@ -1,7 +1,6 @@
 # FinAgent AI — Autonomous Smart Finance Agent
 
-!<img width="1915" height="1081" alt="d95efc7b-6607-4f80-8aa4-5bb1da5fbe31" src="https://github.com/user-attachments/assets/1b0a3656-dbd4-4e58-a4f8-22f93851cfbb" />
-
+![Status](https://img.shields.io/badge/Status-Live%20%26%20Functional-10B981?style=for-the-badge)
 ![Backend](https://img.shields.io/badge/Backend-FastAPI%20%7C%20LangGraph-6366F1?style=for-the-badge)
 ![Frontend](https://img.shields.io/badge/Frontend-React%20%7C%20TypeScript%20%7C%20Vite-38BDF8?style=for-the-badge)
 ![LLM](https://img.shields.io/badge/LLM-Groq%20Llama%203.3%2070B-F59E0B?style=for-the-badge)
@@ -10,16 +9,20 @@
 
 ---
 
-## Screenshots
+## Screenshots<img width="1915" height="1081" alt="b5d98898-7ffb-40a9-8cce-0e49676c21bd" src="https://github.com/user-attachments/assets/ffab5bb1-f48d-4291-a2d7-eca1835d79a3" />
+
 
 ### Main Dashboard
-![FinAgent AI Dashboard](frontend/screeenhots/dashboard.png)
+!<img width="1915" height="1081" alt="b5d98898-7ffb-40a9-8cce-0e49676c21bd" src="https://github.com/user-attachments/assets/b322cf38-a3de-48a8-a7d4-f43946400b2f" />
+
 
 ### Live LangGraph Execution & Tool Trace
-![Live Agent Chat](frontend/screeenhots/live%20chart.png)
+!<img width="1910" height="972" alt="11a24f7b-3049-41aa-9e87-cda078449d42" src="https://github.com/user-attachments/assets/23222e85-328b-4071-9c21-b4b3b9451e50" />
+
 
 ### Smart Notes Vault & Compound Interest Engine
-![Notes Vault](frontend/screeenhots/notes.png)
+!<img width="1890" height="917" alt="b79a3809-4339-4a2b-ae24-fa15681f0e4c" src="https://github.com/user-attachments/assets/c53c4c77-8015-47f5-b53d-6d51ea305af9" />
+
 
 ---
 
