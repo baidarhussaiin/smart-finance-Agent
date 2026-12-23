@@ -9,7 +9,7 @@
 
 ---
 
-## Screenshots<img width="1915" height="1081" alt="b5d98898-7ffb-40a9-8cce-0e49676c21bd" src="https://github.com/user-attachments/assets/ffab5bb1-f48d-4291-a2d7-eca1835d79a3" />
+## Screenshots
 
 
 ### Main Dashboard
