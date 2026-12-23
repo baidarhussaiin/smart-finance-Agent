@@ -1,0 +1,191 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --color-obsidian: #09090B;
+  --color-midnight: #0B0F19;
+  --color-bento: #111827;
+  --color-bento-hover: #151F32;
+  --color-emerald-accent: #10B981;
+  --color-indigo-accent: #6366F1;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: #09090B;
+    color: #F4F4F5;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    overflow-x: hidden;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Futuristic subtle obsidian ambient canvas */
+.ambient-canvas {
+  background-color: #09090B;
+  background-image:
+    radial-gradient(ellipse 65% 45% at 15% -5%, rgba(99, 102, 241, 0.11), transparent 60%),
+    radial-gradient(ellipse 55% 40% at 88% 4%, rgba(16, 185, 129, 0.085), transparent 60%),
+    radial-gradient(ellipse 40% 35% at 50% 95%, rgba(99, 102, 241, 0.05), transparent 65%);
+}
+
+/* Subtle dot-grid backdrop texture */
+.dot-grid-bg {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Elevated Bento Card */
+.bento-card {
+  background-color: rgba(17, 24, 39, 0.78);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  transition: border-color 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.bento-card:hover {
+  border-color: rgba(255, 255, 255, 0.14);
+}
+
+.bento-card-indigo:hover {
+  border-color: rgba(99, 102, 241, 0.42);
+}
+
+.bento-card-emerald:hover {
+  border-color: rgba(16, 185, 129, 0.42);
+}
+
+/* Gradient border wrapper for featured Challenge Scenario card */
+.gradient-border-featured {
+  position: relative;
+  background: linear-gradient(145deg, rgba(16, 185, 129, 0.08), rgba(17, 24, 39, 0.92) 42%, rgba(99, 102, 241, 0.1));
+  border: 1px solid transparent;
+  background-clip: padding-box;
+}
+
+.gradient-border-featured::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.55), rgba(99, 102, 241, 0.55));
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+  opacity: 0.78;
+  transition: opacity 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.gradient-border-featured:hover::before {
+  opacity: 1;
+}
+
+/* Custom slim scrollbars for dark Bento panels */
+.bento-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.bento-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.bento-scroll::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 9999px;
+}
+
+.bento-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Custom sleek range slider for Compound Interest Engine */
+input[type="range"].fin-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 4px;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.1);
+  outline: none;
+  cursor: pointer;
+}
+
+input[type="range"].fin-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 9999px;
+  background: #10B981;
+  border: 2px solid #09090B;
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.2);
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+input[type="range"].fin-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.14);
+  box-shadow: 0 0 0 5px rgba(16, 185, 129, 0.28);
+}
+
+input[type="range"].fin-slider.fin-slider-indigo::-webkit-slider-thumb {
+  background: #6366F1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.22);
+}
+
+input[type="range"].fin-slider.fin-slider-indigo::-webkit-slider-thumb:hover {
+  box-shadow: 0 0 0 5px rgba(99, 102, 241, 0.32);
+}
+
+input[type="range"].fin-slider::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 9999px;
+  background: #10B981;
+  border: 2px solid #09090B;
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.2);
+  cursor: pointer;
+}
+
+input[type="range"].fin-slider.fin-slider-indigo::-moz-range-thumb {
+  background: #6366F1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.22);
+}
+
+/* Smooth fade-slide entry */
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-slide-up {
+  animation: fadeSlideUp 280ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-slide-up {
+    animation: none;
+  }
+}

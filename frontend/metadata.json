@@ -1,0 +1,6 @@
+{
+  "name": "FinAgent AI",
+  "description": "Smart Finance Research & Task Agent dashboard powered by LangGraph, Groq, and Tavily with a futuristic Bento Grid interface, live tool execution traces, notes vault, and interactive compound interest engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
