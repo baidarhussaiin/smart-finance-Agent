@@ -50,3 +50,59 @@ React + TypeScript (Port 3000)
         │                                                               └── Notes Manager
         │
         └── GET  /api/notes  ──► Persistent Notes Storage (notes.json)
+```
+
+---
+
+## Setup & Installation
+
+### 1. Clone the repository
+```bash
+git clone [https://github.com/baidarhussaiin/smart-finance-Agent.git](https://github.com/baidarhussaiin/smart-finance-Agent.git)
+cd smart-finance-Agent
+```
+
+### 2. Backend Setup (FastAPI + LangGraph)
+```bash
+python -m venv venv
+# Windows
+venv\Scripts\activate
+# macOS / Linux
+source venv/bin/activate
+
+pip install -r requirenments.txt
+```
+
+Create a `.env` file in the root directory and add your API keys:
+```env
+GROQ_API_KEY=your_groq_api_key
+TAVILY_API_KEY=your_tavily_api_key
+```
+
+Run the backend server:
+```bash
+python server.py
+```
+
+### 3. Frontend Setup (React + Vite)
+Open a new terminal inside the `frontend` folder:
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+---
+
+## Usage Example
+
+Try this multi-tool prompt in the chat interface:
+> *"Search for the latest news in finance, explain compound interest using Wikipedia, calculate how many days are left until the end of this month, and save a summary to my notes."*
+
+---
+
+## Tech Stack
+
+- **AI & Orchestration:** LangGraph, Groq (Llama 3.3 70B), Tavily Search, Wikipedia API
+- **Backend:** Python, FastAPI, Uvicorn
+- **Frontend:** React, TypeScript, Vite
